@@ -1,0 +1,9 @@
+# Ignore everything in data/
+data/*
+
+# But do not ignore .gitkeep (or any file you choose to keep)
+!data/.gitkeep
+
+# Ignore Python bytecode caches in all folders
+__pycache__/
+**/__pycache__/
